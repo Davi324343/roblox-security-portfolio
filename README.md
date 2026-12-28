@@ -94,7 +94,7 @@ A detecção gera sinais para revisão. Não é recomendável aplicar banimento 
 | [MovementGuard.luau](modules/MovementGuard.luau) | Monitoramento server-side de deslocamento, tolerância e strikes. |
 | [RemoteRequestHandler.server.luau](examples/RemoteRequestHandler.server.luau) | Exemplo de validação de uma solicitação de compra. |
 | [MovementGuardSetup.server.luau](examples/MovementGuardSetup.server.luau) | Exemplo de configuração do monitor de movimento. |
-| [Notas de análise estática](case-studies/static-analysis-notes.md) | Processo de revisão defensiva e reporte responsável. |
+| [Notas de análise estática](case-studies/static-analysis-notes.md) | Processo de revisão defensiva e reporte responsável. |\n| [Estudo: validação de remotes](case-studies/remote-validation-before-after.md) | Comparação entre padrão vulnerável e fluxo defensivo de compra. |\n| [Laboratório: movimento](case-studies/movement-detection-lab.md) | Plano de testes, tolerâncias e avaliação de falsos positivos. |\n| [Modelo de ameaças](docs/threat-model.md) | Ativos, superfícies de entrada, riscos e checklist de auditoria. |
 
 ## Pipeline de análise anti-cheat
 
@@ -116,7 +116,7 @@ Atividades desenvolvidas no contexto do projeto:
 
 Também realizo análise estática preventiva de scripts públicos, procurando falhas de validação server-side e possíveis caminhos de abuso, como alterações indevidas de posse de itens, skins ou permissões. A análise é feita sobre o código, fora do ambiente de jogo. Não executo exploits em experiências de terceiros nem testo acesso não autorizado em servidores de produção.
 
-## Meu padrão de segurança
+## Estudos técnicos e pesquisa\n\nAlém dos módulos Luau, o repositório agora inclui estudos de caso e documentação de revisão:\n\n- [Validação de RemoteEvents: antes e depois](case-studies/remote-validation-before-after.md)\n- [Laboratório de detecção de movimento](case-studies/movement-detection-lab.md)\n- [Modelo de ameaças para experiências Roblox](docs/threat-model.md)\n\nOs estudos descrevem cenários didáticos e planos de teste autorizados. Eles não são apresentados como auditorias independentes nem como resultados de testes em produção.\n\n## Meu padrão de segurança
 
 1. **Servidor como autoridade:** decisões importantes não são delegadas ao cliente.
 2. **Validação em camadas:** tipo, faixa, contexto, propriedade e frequência.
