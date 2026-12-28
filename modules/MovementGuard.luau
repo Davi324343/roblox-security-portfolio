@@ -110,7 +110,7 @@ local function addStrike(player: Player, reason: string, now: number)
 	sample.lastStrikeAt = now
 
 	local threshold = math.floor(getNumber(activeConfig, "StrikesToFlag", DEFAULTS.StrikesToFlag))
-	if sample.strikes >= math.max(1, threshold) then
+	if sample.strikes == math.max(1, threshold) then
 		flag(player, reason, sample.strikes)
 	end
 end
